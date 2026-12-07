@@ -1,5 +1,23 @@
 [
   {
+    "company": "F1 Talent Connect",
+    "role": "Junior Financial Planning Analyst \u2013 December 2026 Graduates",
+    "location": "Boston, MA",
+    "url": "https://www.linkedin.com/jobs/view/junior-financial-planning-analyst-%E2%80%93-december-2026-graduates-at-f1-talent-connect-4496412753",
+    "date_posted": "2026-12-06",
+    "category": "Corporate Finance",
+    "source": "linkedin",
+    "is_closed": false,
+    "requires_visa_sponsorship": true,
+    "us_citizenship_required": false,
+    "company_url": null,
+    "tags": [],
+    "date_added": "2026-12-06",
+    "experience_type": "new_grad",
+    "min_years": 0,
+    "max_years": 0
+  },
+  {
     "company": "Liberty Mutual Insurance",
     "role": "Analyst Development Program - Seattle,WA (September 2027)",
     "location": "Seattle, WA",
@@ -466,6 +484,24 @@
     "experience_type": "entry_level",
     "min_years": 0,
     "max_years": 2
+  },
+  {
+    "company": "Rivian",
+    "role": "Early Career - Finance Associate, EDV Program",
+    "location": "Irvine, CA",
+    "url": "https://www.linkedin.com/jobs/view/early-career-finance-associate-edv-program-at-rivian-4415980300",
+    "date_posted": "2026-11-30",
+    "category": "Corporate Finance",
+    "source": "linkedin",
+    "is_closed": false,
+    "requires_visa_sponsorship": true,
+    "us_citizenship_required": false,
+    "company_url": null,
+    "tags": [],
+    "date_added": "2026-12-06",
+    "experience_type": "new_grad",
+    "min_years": 0,
+    "max_years": 0
   },
   {
     "company": "Affirm",
@@ -11806,41 +11842,5 @@
     "experience_type": "new_grad",
     "min_years": 0,
     "max_years": 0
-  },
-  {
-    "company": "Wells Fargo",
-    "role": "2027 Human Resources Development Program \u2013 Early Careers",
-    "location": "CHARLOTTE, NC",
-    "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/CHARLOTTE-NC/XMLNAME-2027-Human-Resources-Development-Program---Early-Careers_R-572880",
-    "date_posted": "2026-09-07",
-    "category": "Corporate Finance",
-    "source": "workday",
-    "is_closed": false,
-    "requires_visa_sponsorship": true,
-    "us_citizenship_required": false,
-    "company_url": null,
-    "tags": [],
-    "date_added": "2026-09-07",
-    "experience_type": "new_grad",
-    "min_years": 0,
-    "max_years": 0
-  },
-  {
-    "company": "Soporte Vital T\u00e1ctico",
-    "role": "Junior Risk Analyst",
-    "location": "New York, United States",
-    "url": "https://www.linkedin.com/jobs/view/junior-risk-analyst-at-soporte-vital-t%C3%A1ctico-4462245571",
-    "date_posted": "2026-09-07",
-    "category": "Risk Management",
-    "source": "linkedin",
-    "is_closed": false,
-    "requires_visa_sponsorship": true,
-    "us_citizenship_required": false,
-    "company_url": null,
-    "tags": [],
-    "date_added": "2026-09-08",
-    "experience_type": "entry_level",
-    "min_years": 0,
-    "max_years": 2
   }
 ]
