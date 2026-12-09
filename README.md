@@ -1,6 +1,6 @@
 # Finance Jobs Tracker 💰
 
-> A daily-updated list of **601+ open** positions in finance — split into **2027 New Grad Programs** and **Entry-Level Roles (0-2 YOE)**.
+> A daily-updated list of **609+ open** positions in finance — split into **2027 New Grad Programs** and **Entry-Level Roles (0-2 YOE)**.
 >
 > Scraped daily from 107+ ATS endpoints across 10 platforms (LinkedIn, Greenhouse, Workday, Oracle HCM,
 > Ashby, Avature, SmartRecruiters, RSS/Atom feeds, SimplifyJobs). Newest listings first.
@@ -27,18 +27,18 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ---
 
-**Total listings: 601** | **Open: 601** | **New Grad: 350** | **Entry Level: 251**
+**Total listings: 609** | **Open: 609** | **New Grad: 353** | **Entry Level: 256**
 
 > **Interactive view:** See [jobs.html](jobs.html) for a filterable page where you can pick your experience level (0, 1, or 2 years) to filter entry-level roles.
 
 ---
 
-# 🎓 2027 New Grad Programs (350 open)
+# 🎓 2027 New Grad Programs (353 open)
 
 Campus recruiting roles for the Class of 2027 — analyst programs, graduate programs, rotational programs.
 
 
-## 🏦 Investment Banking (51 open)
+## 🏦 Investment Banking (53 open)
 
 <table>
 <tr>
@@ -47,6 +47,20 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 <th>Location</th>
 <th>Application</th>
 <th>Age</th>
+</tr>
+<tr>
+<td>**D.A. Davidson Companies**</td>
+<td>Class of 2027 - Financial Sponsors Group, Investment Banking - Analyst</td>
+<td>New York, NY</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/class-of-2027-financial-sponsors-group-investment-banking-analyst-at-d-a-davidson-companies-4500460216"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>**Piper Sandler**</td>
+<td>Campus Recruiting - 2027 Investment Banking Analyst – Debt Capital Markets</td>
+<td>New York, NY</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/campus-recruiting-2027-investment-banking-analyst-%E2%80%93-debt-capital-markets-at-piper-sandler-4497486835"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>1d</td>
 </tr>
 <tr>
 <td>**Deutsche Bank**</td>
@@ -505,7 +519,7 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 </table>
 
 
-## 💼 Consulting (12 open)
+## 💼 Consulting (13 open)
 
 <table>
 <tr>
@@ -514,6 +528,13 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 <th>Location</th>
 <th>Application</th>
 <th>Age</th>
+</tr>
+<tr>
+<td>**Aon**</td>
+<td>Early Careers: Associate Consultant - Claims Preparation</td>
+<td>Philadelphia, PA</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/early-careers-associate-consultant-claims-preparation-at-aon-4500084777"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>0d</td>
 </tr>
 <tr>
 <td>**Aon**</td>
@@ -2607,7 +2628,7 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 
 ---
 
-# 💼 Entry-Level Roles — 0-2 Years Experience (251 open)
+# 💼 Entry-Level Roles — 0-2 Years Experience (256 open)
 
 Roles for recent grads and early-career professionals with 0-2 years of experience.
 
@@ -2718,7 +2739,7 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 </table>
 
 
-## 📊 Sales & Trading (11 open)
+## 📊 Sales & Trading (13 open)
 
 <table>
 <tr>
@@ -2727,6 +2748,20 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 <th>Location</th>
 <th>Application</th>
 <th>Age</th>
+</tr>
+<tr>
+<td>**First Citizens Wealth**</td>
+<td>Fixed Income Research Analyst I</td>
+<td>Boston, MA</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/fixed-income-research-analyst-i-at-first-citizens-wealth-4496862541"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>**DV Trading LLC**</td>
+<td>Junior Trader - Fixed Income</td>
+<td>Northfield, IL</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/junior-trader-fixed-income-at-dv-trading-llc-4464134350"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>4d</td>
 </tr>
 <tr>
 <td>**Point72**</td>
@@ -2884,7 +2919,7 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 </table>
 
 
-## 📈 Asset Management (15 open)
+## 📈 Asset Management (16 open)
 
 <table>
 <tr>
@@ -2893,6 +2928,13 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 <th>Location</th>
 <th>Application</th>
 <th>Age</th>
+</tr>
+<tr>
+<td>**Frost**</td>
+<td>Wealth Portfolio Management Analyst I</td>
+<td>Austin, TX</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/wealth-portfolio-management-analyst-i-at-frost-4500225026"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>0d</td>
 </tr>
 <tr>
 <td>**First Rate, Inc**</td>
@@ -3623,7 +3665,7 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 </table>
 
 
-## 🛡️ Risk Management (79 open)
+## 🛡️ Risk Management (80 open)
 
 <table>
 <tr>
@@ -3632,6 +3674,13 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 <th>Location</th>
 <th>Application</th>
 <th>Age</th>
+</tr>
+<tr>
+<td>**VanEck**</td>
+<td>Junior Compliance Analyst</td>
+<td>Tampa, FL</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/junior-compliance-analyst-at-vaneck-4498330262"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>0d</td>
 </tr>
 <tr>
 <td>**USAA**</td>
@@ -4189,7 +4238,7 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 </table>
 
 
-## 💻 Financial Technology (32 open)
+## 💻 Financial Technology (33 open)
 
 <table>
 <tr>
@@ -4198,6 +4247,13 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 <th>Location</th>
 <th>Application</th>
 <th>Age</th>
+</tr>
+<tr>
+<td>**Column**</td>
+<td>AML Analyst, Law Enforcement Response</td>
+<td>Remote, USA</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/column/54845fe9-fbed-4098-ad66-2625c781db87"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>0d</td>
 </tr>
 <tr>
 <td>**Stripe**</td>
@@ -4505,7 +4561,7 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 
 <div align="center">
 
-**Last updated: December 09, 2026 at 03:30 AM**
+**Last updated: December 09, 2026 at 11:18 PM**
 
 This list is updated daily via automated scrapers (LinkedIn, Greenhouse, Workday, Oracle HCM, Ashby, Avature, SmartRecruiters, SimplifyJobs) + community contributions.
 
