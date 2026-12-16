@@ -1,5 +1,23 @@
 [
   {
+    "company": "Okta",
+    "role": "Deal Operations Support",
+    "location": "Philippines Remote",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486741",
+    "date_posted": "2026-12-16",
+    "category": "Investment Banking",
+    "source": "greenhouse",
+    "is_closed": false,
+    "requires_visa_sponsorship": true,
+    "us_citizenship_required": false,
+    "company_url": null,
+    "tags": [],
+    "date_added": "2026-12-16",
+    "experience_type": "entry_level",
+    "min_years": 0,
+    "max_years": 2
+  },
+  {
     "company": "Houlihan Lokey",
     "role": "2027 Financial Analyst (Class of 2027), Portfolio Valuation and Fund Advisory Services - New York (English and Japanese Fluency Required)",
     "location": "New York, United States",
@@ -70,6 +88,24 @@
     "experience_type": "entry_level",
     "min_years": 0,
     "max_years": 2
+  },
+  {
+    "company": "Barclays",
+    "role": "2027 Customer and Digital - Data Science Graduate Programme London",
+    "location": "Canary Wharf, 1 Churchill Place",
+    "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330",
+    "date_posted": "2026-12-15",
+    "category": "Corporate Finance",
+    "source": "workday",
+    "is_closed": false,
+    "requires_visa_sponsorship": true,
+    "us_citizenship_required": false,
+    "company_url": null,
+    "tags": [],
+    "date_added": "2026-12-16",
+    "experience_type": "new_grad",
+    "min_years": 0,
+    "max_years": 0
   },
   {
     "company": "LG Energy Solution",
@@ -322,6 +358,24 @@
     "experience_type": "new_grad",
     "min_years": 0,
     "max_years": 0
+  },
+  {
+    "company": "Clearwater Analytics",
+    "role": "Quantitative Financial Analyst I",
+    "location": "Boise, ID",
+    "url": "https://www.linkedin.com/jobs/view/quantitative-financial-analyst-i-at-clearwater-analytics-4465930040",
+    "date_posted": "2026-12-10",
+    "category": "Quantitative Finance",
+    "source": "linkedin",
+    "is_closed": false,
+    "requires_visa_sponsorship": true,
+    "us_citizenship_required": false,
+    "company_url": null,
+    "tags": [],
+    "date_added": "2026-12-16",
+    "experience_type": "entry_level",
+    "min_years": 0,
+    "max_years": 2
   },
   {
     "company": "D.A. Davidson Companies",
