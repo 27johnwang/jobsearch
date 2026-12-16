@@ -18,6 +18,24 @@
     "max_years": 2
   },
   {
+    "company": "Ramp",
+    "role": "Sales Development Representative | New Grad",
+    "location": "New York, NY (HQ); San Francisco, CA; Remote (US); Miami, FL",
+    "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+    "date_posted": "2026-12-16",
+    "category": "Sales (Financial Services)",
+    "source": "ashby",
+    "is_closed": false,
+    "requires_visa_sponsorship": true,
+    "us_citizenship_required": false,
+    "company_url": null,
+    "tags": [],
+    "date_added": "2026-12-16",
+    "experience_type": "new_grad",
+    "min_years": 0,
+    "max_years": 0
+  },
+  {
     "company": "Houlihan Lokey",
     "role": "2027 Financial Analyst (Class of 2027), Portfolio Valuation and Fund Advisory Services - New York (English and Japanese Fluency Required)",
     "location": "New York, United States",
@@ -106,6 +124,24 @@
     "experience_type": "new_grad",
     "min_years": 0,
     "max_years": 0
+  },
+  {
+    "company": "Axos Bank",
+    "role": "Compliance Analyst I",
+    "location": "San Diego, CA",
+    "url": "https://www.linkedin.com/jobs/view/compliance-analyst-i-at-axos-bank-4500791338",
+    "date_posted": "2026-12-15",
+    "category": "Risk Management",
+    "source": "linkedin",
+    "is_closed": false,
+    "requires_visa_sponsorship": true,
+    "us_citizenship_required": false,
+    "company_url": null,
+    "tags": [],
+    "date_added": "2026-12-16",
+    "experience_type": "entry_level",
+    "min_years": 0,
+    "max_years": 2
   },
   {
     "company": "LG Energy Solution",
