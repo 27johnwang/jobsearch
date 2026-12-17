@@ -1,6 +1,6 @@
 # Finance Jobs Tracker 💰
 
-> A daily-updated list of **546+ open** positions in finance — split into **2027 New Grad Programs** and **Entry-Level Roles (0-2 YOE)**.
+> A daily-updated list of **553+ open** positions in finance — split into **2027 New Grad Programs** and **Entry-Level Roles (0-2 YOE)**.
 >
 > Scraped daily from 107+ ATS endpoints across 10 platforms (LinkedIn, Greenhouse, Workday, Oracle HCM,
 > Ashby, Avature, SmartRecruiters, RSS/Atom feeds, SimplifyJobs). Newest listings first.
@@ -27,13 +27,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ---
 
-**Total listings: 546** | **Open: 546** | **New Grad: 303** | **Entry Level: 243**
+**Total listings: 553** | **Open: 553** | **New Grad: 309** | **Entry Level: 244**
 
 > **Interactive view:** See [jobs.html](jobs.html) for a filterable page where you can pick your experience level (0, 1, or 2 years) to filter entry-level roles.
 
 ---
 
-# 🎓 2027 New Grad Programs (303 open)
+# 🎓 2027 New Grad Programs (309 open)
 
 Campus recruiting roles for the Class of 2027 — analyst programs, graduate programs, rotational programs.
 
@@ -873,7 +873,7 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 </table>
 
 
-## 🏢 Corporate Finance (167 open)
+## 🏢 Corporate Finance (173 open)
 
 <table>
 <tr>
@@ -882,6 +882,34 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 <th>Location</th>
 <th>Application</th>
 <th>Age</th>
+</tr>
+<tr>
+<td>**WD**</td>
+<td>Undergraduate Finance Rotational Program</td>
+<td>San Jose, CA</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/undergraduate-finance-rotational-program-at-wd-4501104093"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>**WD**</td>
+<td>MBA Finance Rotational Program</td>
+<td>San Jose, CA</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/mba-finance-rotational-program-at-wd-4500793585"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>**S&P Global**</td>
+<td>CREDit Graduate Program Analyst</td>
+<td>Colorado, United States</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/credit-graduate-program-analyst-at-s-p-global-4502117239"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>**Barclays**</td>
+<td>2027 Customer and Digital - Data Science Graduate Programme Glasgow</td>
+<td>Glasgow Campus</td>
+<td><div align="center"><a href="https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-Glasgow_JR-0000129328"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>1d</td>
 </tr>
 <tr>
 <td>**Houlihan Lokey**</td>
@@ -896,6 +924,13 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 <td>Canary Wharf, 1 Churchill Place</td>
 <td><div align="center"><a href="https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-London_JR-0000129330"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
 <td>2d</td>
+</tr>
+<tr>
+<td>**Aspida**</td>
+<td>Finance Rotational Program</td>
+<td>Raleigh-Durham-Chapel Hill Area</td>
+<td><div align="center"><a href="https://www.linkedin.com/jobs/view/finance-rotational-program-at-aspida-4396154040"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>4d</td>
 </tr>
 <tr>
 <td>**Wells Fargo**</td>
@@ -930,6 +965,13 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 <td>Analyst Development Program - Seattle,WA (September 2027)</td>
 <td>Seattle, WA</td>
 <td><div align="center"><a href="https://www.linkedin.com/jobs/view/analyst-development-program-seattle-wa-september-2027-at-liberty-mutual-insurance-4464910004"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>1w</td>
+</tr>
+<tr>
+<td>**Deutsche Bank**</td>
+<td>2027 DWS Graduate Program (P.A.C.E.) -  Client Coverage Division – Singapore</td>
+<td>Singapore, One Raffles Quay</td>
+<td><div align="center"><a href="https://db.wd3.myworkdayjobs.com/DBWebsite/job/Singapore-One-Raffles-Quay/XMLNAME-2027-DWS-Graduate-Program--PACE-----Client-Coverage-Division---Singapore_R0439327-1"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
 <td>1w</td>
 </tr>
 <tr>
@@ -2278,7 +2320,7 @@ Campus recruiting roles for the Class of 2027 — analyst programs, graduate pro
 
 ---
 
-# 💼 Entry-Level Roles — 0-2 Years Experience (243 open)
+# 💼 Entry-Level Roles — 0-2 Years Experience (244 open)
 
 Roles for recent grads and early-career professionals with 0-2 years of experience.
 
@@ -2645,7 +2687,7 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 </table>
 
 
-## 🔢 Quantitative Finance (57 open)
+## 🔢 Quantitative Finance (58 open)
 
 <table>
 <tr>
@@ -2654,6 +2696,13 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 <th>Location</th>
 <th>Application</th>
 <th>Age</th>
+</tr>
+<tr>
+<td>**Smartodds**</td>
+<td>Junior / Mid-level Quant Developer - Quant Research & Execution</td>
+<td>London, UK</td>
+<td><div align="center"><a href="https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution"><img src="https://i.imgur.com/fbjwDvo.png" width="52" alt="Apply"></a></div></td>
+<td>0d</td>
 </tr>
 <tr>
 <td>**IMC Trading**</td>
@@ -4120,7 +4169,7 @@ Roles for recent grads and early-career professionals with 0-2 years of experien
 
 <div align="center">
 
-**Last updated: December 17, 2026 at 02:59 PM**
+**Last updated: December 17, 2026 at 09:57 PM**
 
 This list is updated daily via automated scrapers (LinkedIn, Greenhouse, Workday, Oracle HCM, Ashby, Avature, SmartRecruiters, SimplifyJobs) + community contributions.
 
