@@ -1,5 +1,23 @@
 [
   {
+    "company": "Carta",
+    "role": "Junior Inbound Compliance Analyst (KYC)",
+    "location": "Sandy, UT",
+    "url": "https://www.linkedin.com/jobs/view/junior-inbound-compliance-analyst-kyc-at-carta-4453475678",
+    "date_posted": "2026-12-26",
+    "category": "Risk Management",
+    "source": "linkedin",
+    "is_closed": false,
+    "requires_visa_sponsorship": true,
+    "us_citizenship_required": false,
+    "company_url": null,
+    "tags": [],
+    "date_added": "2026-12-26",
+    "experience_type": "entry_level",
+    "min_years": 0,
+    "max_years": 2
+  },
+  {
     "company": "Barclays",
     "role": "2028 Operations Analyst Graduate Programme Tokyo",
     "location": "Tokyo, Roppongi Hills Mori Tower",
@@ -9178,23 +9196,5 @@
     "experience_type": "new_grad",
     "min_years": 0,
     "max_years": 0
-  },
-  {
-    "company": "Clearwater Analytics",
-    "role": "Quantitative Financial Analyst I",
-    "location": "Boise, ID",
-    "url": "https://www.linkedin.com/jobs/view/quantitative-financial-analyst-i-at-clearwater-analytics-4470533446",
-    "date_posted": "2026-09-26",
-    "category": "Quantitative Finance",
-    "source": "linkedin",
-    "is_closed": false,
-    "requires_visa_sponsorship": true,
-    "us_citizenship_required": false,
-    "company_url": null,
-    "tags": [],
-    "date_added": "2026-09-26",
-    "experience_type": "entry_level",
-    "min_years": 0,
-    "max_years": 2
   }
 ]
